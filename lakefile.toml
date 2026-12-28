@@ -1,0 +1,82 @@
+name = "mcsp"
+version = "0.1.0"
+defaultTargets = ["MCSP613", "Audit"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "MCSP613"
+
+[[lean_lib]]
+name = "Audit"
+srcDir = "Audit"
+roots = [
+  "FourCheck520",
+  "FourYes520",
+  "Reject520",
+  "GroupMetric",
+  "GroupAudit",
+  "ExtraContext",
+  "FourLift520",
+  "PinLedger",
+  "ResidualAudit",
+  "NoRaw520",
+  "Corner520",
+  "Supply520",
+  "Budget520",
+  "ReserveAudit",
+  "UniformAudit",
+  "Resolve521",
+  "Reindex521",
+  "Joint521",
+  "Pool521",
+  "Controls521",
+  "Checked521",
+  "Incidence522",
+  "SixExample522",
+  "Color522",
+  "Shift522",
+  "Select522",
+  "Bound541",
+  "Finite522",
+  "Walsh523",
+  "Layout523",
+  "Duplicates523",
+  "ByGate523",
+  "Flip523",
+  "Offset523",
+  "Trade523",
+  "Bound391",
+  "Finite523",
+  "Derivative523",
+  "Sparse524",
+  "Lift524",
+  "Repair524",
+  "Sharp524",
+  "Clash524",
+  "Trade524",
+  "Bound361",
+  "Finite524",
+  "Trace525",
+  "Reach525",
+  "Requests525",
+  "Error525",
+  "Group525",
+  "Price525",
+  "Trade525",
+  "Bound316",
+  "Finite525",
+  "Pad526",
+  "Pins526",
+  "Dag526",
+  "Free526",
+  "Pass526",
+  "Endpoint526",
+  "Exact526",
+  "Length526",
+  "Final526",
+  "Plain526",
+]
